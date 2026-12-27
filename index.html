@@ -59,6 +59,55 @@
         margin-top: 40px;
     }
 
+/* Legal Document Cards */
+
+#work {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+#work h2 {
+    grid-column: 1 / -1;
+}
+
+.sample {
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+    transition: transform 0.2s ease;
+}
+
+.sample:hover {
+    transform: translateY(-5px);
+}
+
+.sample h3 {
+    color: #10243A;
+    margin-top: 0;
+}
+
+.sample p {
+    color: #555555;
+    font-size: 14px;
+}
+
+.sample a {
+    display: inline-block;
+    background-color: #10243A;
+    color: #ffffff;
+    padding: 9px 16px;
+    border-radius: 5px;
+}
+
+.sample a:hover {
+    background-color: #D6B56D;
+    color: #10243A;
+    text-decoration: none;
+}
+
     @media (max-width: 600px) {
         main {
             padding: 15px;
